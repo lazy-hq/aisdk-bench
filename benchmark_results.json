@@ -1,0 +1,74 @@
+{
+  "aisdk-embedding-full": {
+    "name": "aisdk_embedding_full",
+    "library": "aisdk",
+    "scenario": "Embedding Full",
+    "latency_ms": 317.207857,
+    "memory_peak_mb": 0.0,
+    "throughput_ops_per_sec": 3.1525070326363323,
+    "binary_size_mb": 10.293319702148438
+  },
+  "rig-qa-streaming": {
+    "name": "rig_qa_streaming",
+    "library": "rig",
+    "scenario": "Q&A Streaming",
+    "latency_ms": 2239.156441,
+    "memory_peak_mb": 0.0,
+    "throughput_ops_per_sec": 0.4465967547820835,
+    "binary_size_mb": 10.66522216796875
+  },
+  "rig-qa": {
+    "name": "rig_qa",
+    "library": "rig",
+    "scenario": "Basic Q&A",
+    "latency_ms": 3385.8318820000004,
+    "memory_peak_mb": 0.0,
+    "throughput_ops_per_sec": 0.29534839142967223,
+    "binary_size_mb": 10.503013610839844
+  },
+  "aisdk-qa-streaming": {
+    "name": "aisdk_qa_streaming",
+    "library": "aisdk",
+    "scenario": "Q&A Streaming",
+    "latency_ms": 1417.6267819999998,
+    "memory_peak_mb": 0.0,
+    "throughput_ops_per_sec": 0.7054042803770902,
+    "binary_size_mb": 10.293319702148438
+  },
+  "aisdk-qa": {
+    "name": "aisdk_qa",
+    "library": "aisdk",
+    "scenario": "Basic Q&A",
+    "latency_ms": 2754.172118,
+    "memory_peak_mb": 0.0,
+    "throughput_ops_per_sec": 0.36308551432369124,
+    "binary_size_mb": 10.293319702148438
+  },
+  "rig-embedding-full": {
+    "name": "rig_embedding_full",
+    "library": "rig",
+    "scenario": "Embedding Full",
+    "latency_ms": 1719.367333,
+    "memory_peak_mb": 0.0,
+    "throughput_ops_per_sec": 0.5816092819765117,
+    "binary_size_mb": 9.700759887695312
+  },
+  "aisdk-embedding": {
+    "name": "aisdk_embedding",
+    "library": "aisdk",
+    "scenario": "Embedding",
+    "latency_ms": 1048.4187670000001,
+    "memory_peak_mb": 0.0,
+    "throughput_ops_per_sec": 0.9538173404330141,
+    "binary_size_mb": 10.293319702148438
+  },
+  "rig-embedding": {
+    "name": "rig_embedding",
+    "library": "rig",
+    "scenario": "Embedding",
+    "latency_ms": 1987.279351,
+    "memory_peak_mb": 0.0,
+    "throughput_ops_per_sec": 0.5032005185867803,
+    "binary_size_mb": 9.700897216796877
+  }
+}
